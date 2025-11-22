@@ -1,0 +1,4 @@
+livekit-server.exe
+livekit-server.zip
+.env.local
+*.local
